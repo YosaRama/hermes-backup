@@ -1,0 +1,43 @@
+# Secrets
+.env
+auth.json
+auth.lock
+
+# Sessions (too large for git, migrate separately)
+state.db
+state.db-shm
+state.db-wal
+sessions/
+
+# Cache & transient files
+.hermes_history
+.skills_prompt_snapshot.json
+.update_check
+.install_method
+models_dev_cache.json
+processes.json
+
+# Logs
+logs/
+*.log
+
+# Runtime
+audio_cache/
+image_cache/
+images/
+pastes/
+sandboxes/
+bin/
+hooks/
+lsp/
+pairing/
+hermes-agent/
+
+# Skill usage telemetry & curator metadata
+skills/.usage.json
+skills/.usage.json.lock
+skills/.curator_backups/
+
+# OS files
+.DS_Store
+Thumbs.db

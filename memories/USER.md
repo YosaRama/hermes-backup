@@ -1,0 +1,5 @@
+yosa-ramadinata, Tech Lead at wearesection. Projects: (1) Storr (catatia/storr-website): Next.js 15 + Prisma + PostgreSQL + Stripe. (2) Senoko Energy (senoko-mobile-app): Flutter + Riverpod + AutoRoute + Drift. Linux dev env, Android Studio JBR at /opt/android-studio-for-platform/jbr, Android SDK at ~/Android/Sdk. PREFERENCES: plan-first to .hermes/plans/<name>.md, wait for "execute" before coding. Verify after every change (yarn tsc --noEmit && yarn lint for Next.js / flutter build for Flutter). Catatia layers: providers=DB, controllers=biz logic, hooks=TanStack, contents=UI. Extensible patterns > narrow tables. Fastlane: gem install > bundler (Ruby 3.3+ conflicts), manual uploads before CI, one-command scripts.
+§
+Prefers clear A/B options when the path forward is ambiguous. Appreciated being given Option A vs Option B with trade-offs explained, rather than having the agent guess and potentially go the wrong direction.
+§
+Currently using Sitecore Content Editor (not Pages/Page Builder) for component authoring. Prefers manual CMS item creation and presentation details configuration.
